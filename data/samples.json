@@ -1,0 +1,200 @@
+[
+  {
+    "id": "LAM001",
+    "category": "Laminates",
+    "image": "https://images.unsplash.com/photo-1615529328331-f8917597711f?w=800&q=80",
+    "brand": "Formica",
+    "sku": "F-LAM-001",
+    "colorCode": "Walnut Brown #8B4513",
+    "description": "High-pressure laminate with walnut wood grain finish. Durable and scratch-resistant surface ideal for countertops and cabinets.",
+    "cost": 45.99,
+    "tags": ["wood-grain", "brown", "durable"]
+  },
+  {
+    "id": "LAM002",
+    "category": "Laminates",
+    "image": "https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?w=800&q=80",
+    "brand": "Wilsonart",
+    "sku": "W-LAM-002",
+    "colorCode": "Arctic White #F8F8FF",
+    "description": "Premium white laminate with matte finish. Perfect for modern kitchen designs and easy to clean.",
+    "cost": 38.50,
+    "tags": ["white", "matte", "modern"]
+  },
+  {
+    "id": "LAM003",
+    "category": "Laminates",
+    "image": "https://images.unsplash.com/photo-1594026112284-02bb6f3352fe?w=800&q=80",
+    "brand": "Arborite",
+    "sku": "A-LAM-003",
+    "colorCode": "Slate Gray #708090",
+    "description": "Contemporary slate gray laminate with textured surface. Excellent for commercial applications.",
+    "cost": 52.00,
+    "tags": ["gray", "textured", "commercial"]
+  },
+  {
+    "id": "PLY001",
+    "category": "Ply",
+    "image": "https://images.unsplash.com/photo-1620221838480-d5c7c84df03e?w=800&q=80",
+    "brand": "Baltic Birch",
+    "sku": "BB-PLY-001",
+    "colorCode": "Natural Birch #F5E6D3",
+    "description": "Premium Baltic birch plywood with void-free core. 13-ply construction for superior strength.",
+    "cost": 89.99,
+    "tags": ["birch", "premium", "void-free"]
+  },
+  {
+    "id": "PLY002",
+    "category": "Ply",
+    "image": "https://images.unsplash.com/photo-1615529179035-e760f6a26bb4?w=800&q=80",
+    "brand": "Marine Grade",
+    "sku": "MG-PLY-002",
+    "colorCode": "Oak Natural #D2B48C",
+    "description": "Marine-grade plywood with waterproof adhesive. Ideal for outdoor and high-moisture applications.",
+    "cost": 125.00,
+    "tags": ["marine", "waterproof", "oak"]
+  },
+  {
+    "id": "PLY003",
+    "category": "Ply",
+    "image": "https://images.unsplash.com/photo-1551808525-51a94da548ce?w=800&q=80",
+    "brand": "Veneer Core",
+    "sku": "VC-PLY-003",
+    "colorCode": "Cherry Red #CD5C5C",
+    "description": "Cherry veneer plywood with smooth sanded surface. Perfect for fine furniture and cabinetry.",
+    "cost": 95.50,
+    "tags": ["cherry", "veneer", "furniture"]
+  },
+  {
+    "id": "HND001",
+    "category": "Handles",
+    "image": "https://images.unsplash.com/photo-1616486029423-aaa4789e8c9a?w=800&q=80",
+    "brand": "Hafele",
+    "sku": "H-HND-001",
+    "colorCode": "Brushed Nickel #C0C0C0",
+    "description": "Modern T-bar handle in brushed nickel finish. 128mm center-to-center spacing.",
+    "cost": 12.99,
+    "tags": ["modern", "nickel", "t-bar"]
+  },
+  {
+    "id": "HND002",
+    "category": "Handles",
+    "image": "https://images.unsplash.com/photo-1620428268482-cf1851a36764?w=800&q=80",
+    "brand": "Blum",
+    "sku": "B-HND-002",
+    "colorCode": "Matte Black #282828",
+    "description": "Contemporary edge pull handle in matte black powder coat. Minimalist design for seamless integration.",
+    "cost": 15.50,
+    "tags": ["black", "minimalist", "edge-pull"]
+  },
+  {
+    "id": "HND003",
+    "category": "Handles",
+    "image": "https://images.unsplash.com/photo-1595428774223-ef52624120d2?w=800&q=80",
+    "brand": "Richelieu",
+    "sku": "R-HND-003",
+    "colorCode": "Antique Brass #B8860B",
+    "description": "Classic cup pull handle in antique brass finish. Perfect for traditional and vintage styles.",
+    "cost": 18.75,
+    "tags": ["brass", "vintage", "cup-pull"]
+  },
+  {
+    "id": "HNG001",
+    "category": "Hinges",
+    "image": "https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=800&q=80",
+    "brand": "Blum",
+    "sku": "B-HNG-001",
+    "colorCode": "Zinc Plated #D3D3D3",
+    "description": "BLUMOTION soft-close hinge with 110° opening angle. Integrated damper for silent closing.",
+    "cost": 8.99,
+    "tags": ["soft-close", "blum", "concealed"]
+  },
+  {
+    "id": "HNG002",
+    "category": "Hinges",
+    "image": "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=800&q=80",
+    "brand": "Salice",
+    "sku": "S-HNG-002",
+    "colorCode": "Nickel Finish #B4B4B4",
+    "description": "Thick door hinge for frameless cabinets. Adjustable in 3 dimensions for perfect alignment.",
+    "cost": 7.50,
+    "tags": ["frameless", "adjustable", "salice"]
+  },
+  {
+    "id": "HNG003",
+    "category": "Hinges",
+    "image": "https://images.unsplash.com/photo-1581092162384-8987c1d64718?w=800&q=80",
+    "brand": "Grass",
+    "sku": "G-HNG-003",
+    "colorCode": "Chrome Steel #C0C0C0",
+    "description": "Heavy-duty European hinge with spring-loaded closing. Perfect for large cabinet doors.",
+    "cost": 9.25,
+    "tags": ["heavy-duty", "european", "spring-loaded"]
+  },
+  {
+    "id": "FIN001",
+    "category": "Finishes",
+    "image": "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=800&q=80",
+    "brand": "Rubio Monocoat",
+    "sku": "RM-FIN-001",
+    "colorCode": "Natural Oak #D2B48C",
+    "description": "Plant-based wood oil finish with single coat application. VOC-free and food-safe when cured.",
+    "cost": 68.00,
+    "tags": ["eco-friendly", "oil", "natural"]
+  },
+  {
+    "id": "FIN002",
+    "category": "Finishes",
+    "image": "https://images.unsplash.com/photo-1560185893-a55cbc8c57e8?w=800&q=80",
+    "brand": "Osmo",
+    "sku": "O-FIN-002",
+    "colorCode": "White Matte #FFFFFF",
+    "description": "Hard-wax oil finish in white matte. Durable, water-resistant, and easy to maintain.",
+    "cost": 55.50,
+    "tags": ["wax", "white", "water-resistant"]
+  },
+  {
+    "id": "FIN003",
+    "category": "Finishes",
+    "image": "https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=800&q=80",
+    "brand": "Minwax",
+    "sku": "M-FIN-003",
+    "colorCode": "Espresso #4A4035",
+    "description": "Oil-based polyurethane stain in espresso color. Deep, rich finish with excellent durability.",
+    "cost": 32.99,
+    "tags": ["stain", "polyurethane", "espresso"]
+  },
+  {
+    "id": "LAM004",
+    "category": "Laminates",
+    "image": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=800&q=80",
+    "brand": "Formica",
+    "sku": "F-LAM-004",
+    "colorCode": "Black Marble #1C1C1C",
+    "description": "Luxurious black marble pattern laminate with high gloss finish. Adds elegance to any space.",
+    "cost": 62.00,
+    "tags": ["marble", "black", "glossy"]
+  },
+  {
+    "id": "HND004",
+    "category": "Handles",
+    "image": "https://images.unsplash.com/photo-1616594266886-0c04f48eb9d8?w=800&q=80",
+    "brand": "Hafele",
+    "sku": "H-HND-004",
+    "colorCode": "Polished Chrome #E5E5E5",
+    "description": "Sleek bar handle in polished chrome. 192mm length, perfect for larger cabinet doors.",
+    "cost": 22.50,
+    "tags": ["chrome", "bar", "polished"]
+  },
+  {
+    "id": "PLY004",
+    "category": "Ply",
+    "image": "https://images.unsplash.com/photo-1615529182904-14819c35db37?w=800&q=80",
+    "brand": "ApplePly",
+    "sku": "AP-PLY-004",
+    "colorCode": "Maple Light #F5DEB3",
+    "description": "Premium hardwood plywood with maple veneer on both faces. Excellent for visible surfaces.",
+    "cost": 110.00,
+    "tags": ["maple", "hardwood", "premium"]
+  }
+]
